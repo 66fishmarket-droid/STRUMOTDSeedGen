@@ -144,7 +144,7 @@ song,Lonely Blue Boy,Conway Twitty,1960-01,01,,US Top 10,https://en.wikipedia.or
 song,What in the World's Come Over You,Jack Scott,1959-12,12.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-02-08,1960-02-22,5.0,wikitext:released,2025-11-20
 song,You Got What It Takes,Marv Johnson,1959,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-02-08,1960-02-08,10.0,wikidata:P577,2025-11-20
 song,Let It Be Me,The Everly Brothers,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-02-15,1960-02-22,7.0,,2025-11-20
-song,Theme from,Percy Faith,1959-09,9.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-02-15,1960-02-22,1.0,wikitext:released,2025-11-20
+song,Theme from,Percy Faith,1959-09,9.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-02-15,1960-02-22,1.0,error:HTTPError,2025-11-20
 song,Beyond the Sea,Bobby Darin,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-02-22,1960-02-29,6.0,error:HTTPError,2025-11-20
 song,Baby (You've Got What It Takes),Dinah Washington and Brook Benton,1960-01,1.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-02-29,1960-03-21,5.0,wikidata:P577,2025-11-20
 song,Wild One,Bobby Rydell,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-02-29,1960-03-28,2.0,,2025-11-20
@@ -157,7 +157,7 @@ song,Footsteps,Steve Lawrence,,,,US Top 10,https://en.wikipedia.org/wiki/List_of
 song,Mama,Connie Francis,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-04-04,1960-04-11,8.0,,2025-11-20
 song,Sink the Bismarck,Johnny Horton,1960,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-04-04,1960-04-25,3.0,wikidata:P577,2025-11-20
 song,Greenfields,The Brothers Four,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-04-11,1960-04-18,2.0,,2025-11-20
-song,I Love the Way You Love,Marv Johnson,1964,02,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-04-11,1960-04-11,9.0,wikidata:P577,2025-11-20
+song,I Love the Way You Love,Marv Johnson,1960-02,02,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-04-11,1960-04-11,9.0,wikitext:released,2025-11-20
 song,Sixteen Reasons,Connie Stevens,1959-12,12,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-04-18,1960-05-02,3.0,wikidata:P577,2025-11-20
 song,Stuck on You,Elvis Presley,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-04-18,1960-04-25,1.0,,2025-11-20
 song,The Old Lamplighter,The Browns,1946,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1960,1960-04-25,1960-05-02,5.0,wikidata:P577,2025-11-20
@@ -361,7 +361,7 @@ song,Love Letters,Ketty Lester,,,,US Top 10,https://en.wikipedia.org/wiki/List_o
 song,Mashed Potato Time,Dee Dee Sharp,1962-02,02,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1962,1962-04-07,1962-05-05,2.0,wikitext:released,2025-11-20
 song,Young World,Rick Nelson,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1962,1962-04-07,1962-04-21,5.0,,2025-11-20
 song,Lover Please,Clyde McPhatter,1962-02,02,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1962,1962-04-14,1962-04-21,7.0,wikitext:released,2025-11-20
-song,Shout,Joey Dee and the Starliters,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1962,1962-04-21,1962-05-05,6.0,,2025-11-20
+song,Shout,Joey Dee and the Starliters,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1962,1962-04-21,1962-05-05,6.0,error:HTTPError,2025-11-20
 song,Soldier Boy,The Shirelles,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1962,1962-04-21,1962-05-05,1.0,error:HTTPError,2025-11-20
 song,Stranger on the Shore,Mr. Acker Bilk,1961-10,10,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1962,1962-04-21,1962-05-26,1.0,wikitext:released,2025-11-20
 song,"Twist, Twist Senora",Gary U.S. Bonds,1962-03,3.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1962,1962-04-28,1962-05-12,9.0,error:HTTPError,2025-11-20
@@ -449,7 +449,7 @@ song,It's Up to You,Rick Nelson,,,,US Top 10,https://en.wikipedia.org/wiki/List_
 song,Walk Right In,The Rooftop Singers,1962-12,12,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-01-26,1963-01-26,1.0,wikitext:released,2025-11-20
 song,Loop de Loop,Johnny Thunder,1962-12,12,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-02-02,1963-02-09,4.0,wikitext:released,2025-11-20
 song,Up on the Roof,The Drifters,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-02-02,1963-02-09,5.0,,2025-11-20
-song,Rhythm of the Rain,The Cascades,1962-11,11,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-02-09,1963-03-09,3.0,error:HTTPError,2025-11-20
+song,Rhythm of the Rain,The Cascades,1962-11,11,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-02-09,1963-03-09,3.0,wikitext:released,2025-11-20
 song,Ruby Baby,Dion,1956,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-02-09,1963-02-23,2.0,wikidata:P577,2025-11-20
 song,Walk Like a Man,The Four Seasons,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-02-09,1963-03-02,1.0,,2025-11-20
 song,You've Really Got a Hold on Me,The Miracles,1962-11-09,11.0,9.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-02-09,1963-02-09,8.0,wikitext:released,2025-11-20
@@ -511,7 +511,7 @@ song,"Hello Muddah, Hello Fadduh (A Letter from Camp)",Allan Sherman,1963-08,8.0
 song,My Boyfriend's Back,The Angels,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-08-17,1963-08-31,1.0,,2025-11-20
 song,Denise,Randy & the Rainbows,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-08-24,1963-08-24,10.0,,2025-11-20
 song,If I Had a Hammer,Trini Lopez,1962-08,08,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-08-31,1963-09-07,3.0,wikidata:P577,2025-11-20
-song,Mockingbird,Inez and Charlie Foxx,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-08-31,1963-09-07,7.0,,2025-11-20
+song,Mockingbird,Inez and Charlie Foxx,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-08-31,1963-09-07,7.0,error:HTTPError,2025-11-20
 song,Blue Velvet,Bobby Vinton,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-09-07,1963-09-21,1.0,error:HTTPError,2025-11-20
 song,Heat Wave,Martha and the Vandellas,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-09-07,1963-09-21,4.0,,2025-11-20
 song,Hey Girl,Freddie Scott,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1963,1963-09-07,1963-09-07,10.0,error:HTTPError,2025-11-20
@@ -615,7 +615,7 @@ song,Wishin' and Hopin,Dusty Springfield,1963,,,US Top 10,https://en.wikipedia.o
 song,Everybody Loves Somebody,Dean Martin,1964-06,06,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1964,1964-08-01,1964-08-15,1.0,wikitext:released,2025-11-20
 song,Where Did Our Love Go,The Supremes,1964-06-17,06,17,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1964,1964-08-01,1964-08-22,1.0,wikitext:released,2025-11-20
 song,I Wanna Love Him So Bad,The Jelly Beans,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1964,1964-08-08,1964-08-08,9.0,,2025-11-20
-song,Under the Boardwalk,The Drifters,1964-06,06,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1964,1964-08-08,1964-08-22,4.0,wikitext:released,2025-11-20
+song,Under the Boardwalk,The Drifters,1964-06,06,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1964,1964-08-08,1964-08-22,4.0,wikidata:P577,2025-11-20
 song,C'mon and Swim,Bobby Freeman,1964-06,6.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1964,1964-08-15,1964-08-29,5.0,wikitext:released,2025-11-20
 song,The House of the Rising Sun,The Animals,1969-12,12,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1964,1964-08-15,1964-09-05,1.0,wikitext:released,2025-11-20
 song,Because,The Dave Clark Five,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1964,1964-08-22,1964-09-12,3.0,,2025-11-20
@@ -710,7 +710,7 @@ song,Wonderful World,Herman's Hermits,,,,US Top 10,https://en.wikipedia.org/wiki
 song,For Your Love,The Yardbirds,1965-04-09,4.0,9.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1965,1965-06-19,1965-07-03,6.0,wikitext:released,2025-11-20
 song,"Hush, Hush, Sweet Charlotte",Patti Page,1964,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1965,1965-06-19,1965-06-26,8.0,wikidata:P577,2025-11-20
 song,(I Can't Get No) Satisfaction,The Rolling Stones,2000-05-03,5.0,3.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1965,1965-06-26,1965-07-10,1.0,wikitext:released,2025-11-20
-song,The Seventh Son,Johnny Rivers,1955,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1965,1965-06-26,1965-07-03,7.0,wikitext:released,2025-11-20
+song,The Seventh Son,Johnny Rivers,1965,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1965,1965-06-26,1965-07-03,7.0,wikidata:P577,2025-11-20
 song,What the World Needs Now Is Love,Jackie DeShannon,1965,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1965,1965-07-03,1965-07-24,7.0,wikidata:P577,2025-11-20
 song,"Yes, I'm Ready",Barbara Mason,1965-05,5.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1965,1965-07-03,1965-07-31,5.0,wikitext:released,2025-11-20
 song,Cara Mia,Jay and the Americans,1965-05,05,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1965,1965-07-10,1965-07-31,4.0,wikitext:released,2025-11-20
@@ -872,7 +872,7 @@ song,Devil with a Blue Dress On,Mitch Ryder and the Detroit Wheels,1964,09,,US T
 song,Good Vibrations,The Beach Boys,1966-10-10,10.0,10.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1966,1966-11-12,1966-12-10,1.0,wikidata:P577,2025-11-20
 song,I'm Your Puppet,James & Bobby Purify,1966-09,9.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1966,1966-11-12,1966-11-26,6.0,wikitext:released,2025-11-20
 song,Winchester Cathedral,The New Vaudeville Band,1079,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1966,1966-11-12,1966-12-03,1.0,wikitext:released,2025-11-20
-song,You Keep Me Hangin' On,The Supremes,1966-08,8.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1966,1966-11-12,1966-11-19,1.0,wikidata:P577,2025-11-20
+song,You Keep Me Hangin' On,The Supremes,1966-08,8.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1966,1966-11-12,1966-11-19,1.0,error:HTTPError,2025-11-20
 song,Rain on the Roof,The Lovin' Spoonful,1980-10-26,10.0,26.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1966,1966-11-19,1966-11-19,10.0,wikitext:released,2025-11-20
 song,Turn! Turn! Turn!,The Byrds,1965-10-01,10.0,1.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1966,1966-11-20,1966-12-04,1.0,wikidata:P577,2025-11-20
 song,Born Free,Roger Williams,1966-03-14,3.0,14.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1966,1966-11-26,1966-12-17,7.0,wikidata:P577,2025-11-20
@@ -892,7 +892,7 @@ song,Standing in the Shadows of Love,Four Tops,1966-11-28,11.0,28.0,US Top 10,ht
 song,Words of Love,The Mamas and the Papas,1957,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-01-07,1967-01-21,5.0,wikidata:P577,2025-11-20
 song,Georgy Girl,The Seekers,1966,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-01-14,1967-02-04,2.0,wikidata:P577,2025-11-20
 song,Nashville Cats,The Lovin' Spoonful,1966-11,11,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-01-21,1967-01-28,8.0,wikitext:released,2025-11-20
-song,Tell It to the Rain,The Four Seasons,1966-11,11,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-01-21,1967-01-21,10.0,error:HTTPError,2025-11-20
+song,Tell It to the Rain,The Four Seasons,1966-11,11,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-01-21,1967-01-21,10.0,wikitext:released,2025-11-20
 song,(We Ain't Got) Nothin' Yet,Blues Magoos,1966-10,10.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-01-28,1967-02-11,5.0,error:HTTPError,2025-11-20
 song,Kind of a Drag,The Buckinghams,1966-12,12,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-01-28,1967-02-18,1.0,wikidata:P577,2025-11-20
 song,Love Is Here and Now You're Gone,The Supremes,1966,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-02-11,1967-03-11,1.0,wikidata:P577,2025-11-20
@@ -961,7 +961,7 @@ song,Reflections,Diana Ross & The Supremes,,,,US Top 10,https://en.wikipedia.org
 song,You're My Everything,The Temptations,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-08-26,1967-09-16,6.0,error:HTTPError,2025-11-20
 song,Come Back When You Grow Up,Bobby Vee,1967,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-09-02,1967-09-09,3.0,wikidata:P577,2025-11-20
 song,"Apples, Peaches, Pumpkin Pie",Jay & the Techniques,1967-03,3.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-09-09,1967-09-23,6.0,wikitext:released,2025-11-20
-song,San Franciscan Nights,Eric Burdon & The Animals,1967-08,08,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-09-09,1967-09-16,9.0,wikitext:released,2025-11-20
+song,San Franciscan Nights,Eric Burdon & The Animals,1967-08,08,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-09-09,1967-09-16,9.0,error:HTTPError,2025-11-20
 song,The Letter,The Box Tops,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-09-09,1967-09-23,1.0,error:HTTPError,2025-11-20
 song,Funky Broadway,Wilson Pickett,1967,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-09-16,1967-09-30,8.0,wikidata:P577,2025-11-20
 song,(Your Love Keeps Lifting Me) Higher and Higher,Jackie Wilson,1967-08,8.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-09-23,1967-10-07,6.0,error:HTTPError,2025-11-20
@@ -978,7 +978,7 @@ song,It Must Be Him,Vikki Carr,,,,US Top 10,https://en.wikipedia.org/wiki/List_o
 song,Your Precious Love,Marvin Gaye & Tammi Terrell,1967-08-22,8.0,22.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-10-21,1967-11-04,5.0,wikitext:released,2025-11-20
 song,(You Make Me Feel Like) A Natural Woman,Aretha Franklin,1967-09,9.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-10-28,1967-11-04,8.0,wikitext:released,2025-11-20
 song,Incense and Peppermints,Strawberry Alarm Clock,1967-05-19,5.0,19.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-10-28,1967-11-25,1.0,wikidata:P577,2025-11-20
-song,Please Love Me Forever,Bobby Vinton,1958,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-11-04,1967-11-18,6.0,error:HTTPError,2025-11-20
+song,Please Love Me Forever,Bobby Vinton,1958,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-11-04,1967-11-18,6.0,wikidata:P577,2025-11-20
 song,"The Rain, The Park & Other Things",The Cowsills,1967-09,9.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-11-04,1967-12-02,2.0,error:HTTPError,2025-11-20
 song,I Can See for Miles,The Who,1967-09-18,9.0,18.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-11-18,1967-11-25,9.0,wikitext:released,2025-11-20
 song,I Say a Little Prayer,Dionne Warwick,1967-10,10,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1967,1967-11-18,1967-12-09,4.0,wikidata:P577,2025-11-20
@@ -1148,7 +1148,7 @@ song,What Does It Take (To Win Your Love),Junior Walker & the All Stars,1969-04-
 song,My Cherie Amour,Stevie Wonder,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-07-19,1969-07-26,4.0,,2025-11-20
 song,"Baby, I Love You",Andy Kim,1963-11,11.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-07-26,1969-07-26,9.0,wikitext:released,2025-11-20
 song,Honky Tonk Women,The Rolling Stones,1969-07-04,7.0,4.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-08-02,1969-08-23,1.0,wikidata:P577,2025-11-20
-song,"Ruby, Don't Take Your Love to Town",Kenny Rogers and The First Edition,1967,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-08-02,1969-08-02,6.0,wikidata:P577,2025-11-20
+song,"Ruby, Don't Take Your Love to Town",Kenny Rogers and The First Edition,1967,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-08-02,1969-08-02,6.0,error:HTTPError,2025-11-20
 song,Sweet Caroline,Neil Diamond,1969-05-28,5.0,28.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-08-02,1969-08-16,4.0,wikidata:P577,2025-11-20
 song,A Boy Named Sue,Johnny Cash,1968,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-08-09,1969-08-23,2.0,wikidata:P577,2025-11-20
 song,Put a Little Love in Your Heart,Jackie DeShannon,1969-06,06,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-08-09,1969-08-30,4.0,wikidata:P577,2025-11-20
@@ -1163,7 +1163,7 @@ song,I'll Never Fall in Love Again,Tom Jones,1969,,,US Top 10,https://en.wikiped
 song,I Can't Get Next to You,The Temptations,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-09-13,1969-10-18,1.0,error:HTTPError,2025-11-20
 song,Jean,Oliver,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-09-20,1969-10-04,2.0,,2025-11-20
 song,Little Woman,Bobby Sherman,1969-05,05,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-09-20,1969-10-04,3.0,wikidata:P577,2025-11-20
-song,Hot Fun in the Summertime,Sly and the Family Stone,1969-08,08,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-09-27,1969-10-18,2.0,error:HTTPError,2025-11-20
+song,Hot Fun in the Summertime,Sly and the Family Stone,1969-08,08,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-09-27,1969-10-18,2.0,wikidata:P577,2025-11-20
 song,"Oh, What a Night",The Dells,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-09-27,1969-09-27,10.0,error:HTTPError,2025-11-20
 song,Everybody's Talkin,Nilsson,1968-07,7.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-10-04,1969-10-11,6.0,wikitext:released,2025-11-20
 song,This Girl Is a Woman Now,Gary Puckett & The Union Gap,1969-06-17,6.0,17.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1969,1969-10-11,1969-10-11,9.0,wikitext:released,2025-11-20
@@ -1408,7 +1408,7 @@ song,The First Time Ever I Saw Your Face,Roberta Flack,1972-03-07,3.0,7.0,US Top
 song,In the Rain,The Dramatics,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1972,1972-04-08,1972-04-22,5.0,,2025-11-20
 song,A Cowboy's Work Is Never Done,Sonny & Cher,1972-02,2.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1972,1972-04-15,1972-04-29,8.0,wikidata:P577,2025-11-20
 song,"Betcha by Golly, Wow",The Stylistics,1972-02-17,2.0,17.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1972,1972-04-15,1972-05-06,3.0,wikidata:P577,2025-11-20
-song,Day Dreaming,Aretha Franklin,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1972,1972-04-15,1972-05-06,5.0,,2025-11-20
+song,Day Dreaming,Aretha Franklin,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1972,1972-04-15,1972-05-06,5.0,error:HTTPError,2025-11-20
 song,Doctor My Eyes,Jackson Browne,1972-03,03,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1972,1972-04-22,1972-05-06,8.0,wikidata:P577,2025-11-20
 song,Look What You Done for Me,Al Green,1972-03,03,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1972,1972-04-29,1972-05-27,4.0,wikidata:P577,2025-11-20
 song,Back Off Boogaloo,Ringo Starr,1972-03-17,3.0,17.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1972,1972-05-06,1972-05-13,9.0,wikidata:P577,2025-11-20
@@ -1593,7 +1593,7 @@ song,Seasons in the Sun,Terry Jacks,1973-11,11,,US Top 10,https://en.wikipedia.o
 song,Dark Lady,Cher,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1974,1974-03-02,1974-03-23,1.0,,2025-11-20
 song,Put Your Hands Together,The O'Jays,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1974,1974-03-02,1974-03-02,10.0,,2025-11-20
 song,Mockingbird,Carly Simon and James Taylor,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1974,1974-03-09,1974-03-23,5.0,,2025-11-20
-song,Sunshine on My Shoulders,John Denver,1971,05,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1974,1974-03-09,1974-03-30,1.0,wikidata:P577,2025-11-20
+song,Sunshine on My Shoulders,John Denver,1973-05,05,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1974,1974-03-09,1974-03-30,1.0,wikitext:released,2025-11-20
 song,Jet,Paul McCartney & Wings,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1974,1974-03-16,1974-03-30,7.0,,2025-11-20
 song,Bennie and the Jets,Elton John,1974-02-04,2.0,4.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1974,1974-03-23,1974-04-13,1.0,wikitext:released,2025-11-20
 song,Eres tú,Mocedades,1973-03,3.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1974,1974-03-23,1974-03-23,9.0,wikitext:released,2025-11-20
@@ -2120,7 +2120,7 @@ song,You Decorated My Life,Kenny Rogers,1979-09-10,9.0,10.0,US Top 10,https://en
 song,Babe,Styx,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1979,1979-11-03,1979-12-08,1.0,,2025-11-20
 song,No More Tears (Enough Is Enough),Barbra Streisand and Donna Summer,1979-10,10.0,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1979,1979-11-03,1979-11-24,1.0,wikidata:P577,2025-11-20
 song,Please Don't Go,KC and the Sunshine Band,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1979,1979-11-10,1979-01-05,1.0,,2025-11-20
-song,Send One Your Love,Stevie Wonder,1979-11,11,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1979,1979-11-24,1979-12-22,4.0,error:HTTPError,2025-11-20
+song,Send One Your Love,Stevie Wonder,1979-11,11,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1979,1979-11-24,1979-12-22,4.0,wikidata:P577,2025-11-20
 song,Escape (The Piña Colada Song),Rupert Holmes,1979-09-17,9.0,17.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1979,1979-12-01,1979-12-22,1.0,wikitext:released,2025-11-20
 song,Ships,Barry Manilow,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1979,1979-12-01,1979-12-01,9.0,,2025-11-20
 song,Do That to Me One More Time,Captain & Tennille,1980,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1979,1979-12-08,1979-02-16,1.0,wikidata:P577,2025-11-20
@@ -2737,7 +2737,7 @@ song,True Blue,Madonna,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billbo
 song,The Rain,"Oran ""Juice"" Jones",,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1986,1986-11-08,1986-11-15,9.0,,2025-11-20
 song,Word Up!,Cameo,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1986,1986-11-08,1986-11-22,6.0,,2025-11-20
 song,You Give Love a Bad Name,Bon Jovi,1986-07-23,7.0,23.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1986,1986-11-08,1986-11-29,1.0,wikidata:P577,2025-11-20
-song,The Next Time I Fall,Peter Cetera and Amy Grant,1986,09,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1986,1986-11-15,1986-12-06,1.0,wikidata:P577,2025-11-20
+song,The Next Time I Fall,Peter Cetera and Amy Grant,1986-09,09,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1986,1986-11-15,1986-12-06,1.0,wikitext:released,2025-11-20
 song,Hip to Be Square,Huey Lewis and the News,1986-10-06,10.0,6.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1986,1986-11-22,1986-12-06,3.0,wikidata:P577,2025-11-20
 song,Love Will Conquer All,Lionel Richie,1986-07-15,7.0,15.0,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1986,1986-11-22,1986-11-29,9.0,wikidata:P577,2025-11-20
 song,The Way It Is,Bruce Hornsby and the Range,,,,US Top 10,https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_top-ten_singles_in_1986,1986-11-22,1986-12-13,1.0,,2025-11-20
